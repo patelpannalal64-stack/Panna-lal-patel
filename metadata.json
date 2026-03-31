@@ -1,0 +1,5 @@
+{
+  "name": "Remix: RedNote Video Downloader",
+  "description": "A simple and efficient web application to download videos from Xiaohongshu (RedNote) by pasting the link.",
+  "requestFramePermissions": []
+}
